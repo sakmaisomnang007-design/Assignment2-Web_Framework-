@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Controllers\ContactController;
 use App\Http\Controllers\PagesController;
 use Illuminate\Support\Facades\Route;
 
@@ -37,3 +38,5 @@ Route::get('/report',[PagesController::class,"report"]);
 
 // });
 Route::get('/profile',[PagesController::class,"profile"]);
+
+Route::post('/contact-form',[ContactController::class,"store"]);
